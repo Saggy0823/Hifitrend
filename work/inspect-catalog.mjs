@@ -1,0 +1,1 @@
+import { DatabaseSync } from 'node:sqlite';const db=new DatabaseSync('outputs/storefront/store.db');console.log(db.prepare('SELECT id,slug,name,active FROM products WHERE active=1 ORDER BY id').all());db.close();

@@ -1,0 +1,106 @@
+<!doctype html><html lang="en-IN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Help — HiFi Trend 17</title>
+<link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;600;700&family=Manrope:wght@500;800&display=swap" rel="stylesheet">
+<style>
+*{box-sizing:border-box;margin:0;padding:0}html{scroll-behavior:smooth;overflow-x:clip}
+body{--bg:#0b1f42;--fg:#f3f6fd;--mute:#b4c5e4;--acc:#8ab4ff;--line:#8ab4ff2e;--panel:#102850;--head:Georgia,'Times New Roman',serif;background:var(--bg);color:var(--fg);font:16px/1.75 'DM Sans',Arial,sans-serif}
+a{color:inherit}h1,h2,.logo{font-family:var(--head);line-height:1.15}p{color:var(--mute)}:focus-visible{outline:3px solid var(--acc);outline-offset:3px}
+#bar{position:fixed;inset:0 0 auto;height:3px;background:var(--acc);transform:scaleX(0);transform-origin:left;z-index:9}
+footer{display:flex;flex-wrap:wrap;justify-content:center;gap:24px;padding:30px 6vw;margin-top:80px;border-top:1px solid var(--line);font-size:14px}
+.top{background:#091225;text-align:center;font-size:8px;letter-spacing:.14em;text-transform:uppercase;padding:8px}
+header{position:sticky;top:0;z-index:8;display:flex;align-items:center;justify-content:space-between;gap:12px;min-height:72px;padding:12px 2.3vw;background:#091225ed;backdrop-filter:blur(14px);border:1px solid #ffffff24;border-radius:0 0 16px 16px;color:#fff}
+header a{text-decoration:none}.logo{font:800 18px Manrope,sans-serif;letter-spacing:.19em}.logo span{color:#8ab4ff}.logo small{font-size:9px;color:#8ab4ff;vertical-align:top}
+.menu{display:flex;gap:4px;padding:5px;border:1px solid #ffffff14;border-radius:999px;background:#ffffff08}.menu a,.act a,.burger{font-size:9px;font-weight:700;letter-spacing:.09em;text-transform:uppercase}.menu a{padding:8px 15px;border-radius:999px;transition:.3s}.menu a:hover{background:#ffffff16;transform:translateY(-2px)}
+.act{display:flex;align-items:center;gap:18px}.act a:last-of-type{border:1px solid #ffffff34;border-radius:13px;padding:10px 13px}.act b{display:inline-grid;place-items:center;min-width:20px;height:20px;margin-left:6px;border-radius:50%;background:#8ab4ff;color:#091225}.act .burger{display:none;padding:6px 10px}
+nav.tabs{display:flex;flex-wrap:wrap;justify-content:center;gap:8px;padding:18px 12px}.tabs a{text-decoration:none;font-size:13px;border:1px solid var(--line);border-radius:999px;padding:6px 16px;transition:.3s}.tabs a:hover{border-color:var(--acc)}.tabs a[aria-current]{background:#f3f6fd;color:#091225}
+@media(min-width:761px){nav.tabs{position:fixed;right:16px;top:150px;z-index:7;flex-direction:column;flex-wrap:nowrap;width:112px;padding:8px;background:#091225e6;border:1px solid var(--line);border-radius:28px;backdrop-filter:blur(12px);animation:slidein .8s cubic-bezier(.16,1,.3,1) both}.tabs a{text-align:center;padding:10px 0}.tabs a:hover{transform:translateX(-6px)}.hero{padding-right:calc(6vw + 130px)}main{margin-right:130px;margin-left:auto}}
+@keyframes slidein{from{opacity:0;transform:translateX(80px)}}
+h1 b:last-child:not(:first-child){font-style:italic;color:var(--acc)}
+@media(max-width:760px){.act .burger{display:block}.act a:not(:last-of-type){display:none}.menu{display:none;position:absolute;top:100%;left:8px;right:8px;flex-direction:column;background:#091225;border-radius:16px}.menu.open{display:flex}.logo{font-size:15px}}
+.hero{position:relative;padding:11vh 6vw 9vh;overflow:hidden}h1{font-size:clamp(40px,7vw,92px);letter-spacing:-.025em;position:relative;max-width:12ch}h1 b{display:inline-block;font-weight:inherit;animation:word 1s cubic-bezier(.16,1,.3,1) both}.hero p{font-size:18px;margin-top:18px;position:relative;animation:word 1s .4s both}
+@keyframes word{from{opacity:0;transform:translateY(60px);filter:blur(8px)}}@keyframes spin{to{transform:rotate(360deg)}}@keyframes draw{from{transform:scaleX(0)}}@keyframes float{50%{transform:translateY(-22px) rotate(8deg)}}
+main{overflow-x:clip;max-width:1080px;margin:auto;padding:30px 6vw}.r{opacity:0;transition:opacity .9s,transform .9s cubic-bezier(.16,1,.3,1),translate .4s}.r.in{opacity:1;transform:none!important}
+
+[data-p=terms] .hero:after{content:'';position:absolute;left:6vw;right:6vw;bottom:0;height:1px;background:var(--fg);transform-origin:left;animation:draw 1.6s .5s both}
+.doc{display:grid;grid-template-columns:220px 1fr;gap:60px}.toc{position:sticky;top:30px;align-self:start;display:grid;gap:8px;font-size:14px}.toc a{text-decoration:none;color:var(--mute);border-left:2px solid var(--line);padding-left:14px;transition:.3s}.toc a.on{color:var(--fg);border-color:var(--acc);padding-left:22px}
+.clause{padding:44px 0;border-bottom:1px solid var(--line);transform:translateX(50px)}.clause small{font:500 46px var(--head);color:var(--acc)}.clause h2{font-size:30px;margin:6px 0 10px}
+
+[data-p=privacy] .hero{min-height:65vh;text-align:center}[data-p=privacy] h1{margin:auto}
+.rings i{position:absolute;left:50%;top:50%;width:var(--s);height:var(--s);margin:calc(var(--s)/-2);border:1px solid var(--line);border-top-color:var(--acc);border-radius:50%;animation:spin var(--t) linear infinite}
+.layer{position:sticky;top:calc(30px + var(--i)*14px);background:var(--panel);border:1px solid var(--line);border-radius:18px;padding:44px;margin-bottom:12vh;min-height:230px;box-shadow:0 -18px 50px #0007;transform:perspective(900px) rotateX(-14deg) translateY(70px)}.layer h2{font-size:28px;margin-bottom:12px;color:var(--acc)}
+
+.split{display:grid;grid-template-columns:300px 1fr;gap:50px}.side{position:sticky;top:30px;align-self:start}
+input,select,textarea{width:100%;font:inherit;color:var(--fg);background:transparent;border:0;border-bottom:2px solid var(--line);padding:12px 0;margin-bottom:18px;transition:border-color .4s}:is(input,textarea):focus{border-color:var(--acc)}option{background:var(--panel)}
+button{font:600 15px Manrope,sans-serif;cursor:pointer;background:none;color:var(--fg);border:1px solid var(--line);border-radius:6px;padding:10px 18px;transition:.3s}button:hover{border-color:var(--acc)}button[aria-pressed=true],.go{background:var(--fg);color:var(--bg)}
+.chips{display:flex;flex-wrap:wrap;gap:8px}.qa{background:var(--panel);border-radius:10px;margin-bottom:10px;border-left:3px solid transparent;transform:translateY(30px);transition:.4s}.qa.open{border-color:var(--acc);box-shadow:0 20px 40px #0d152616}
+.qa button{display:flex;justify-content:space-between;gap:12px;width:100%;border:0;text-align:left;padding:22px}.qa span{transition:transform .4s}.qa.open span{transform:rotate(45deg)}.ans{display:grid;grid-template-rows:0fr;visibility:hidden;transition:.5s}.ans div{overflow:hidden}.ans p{padding:0 22px 22px}.open .ans{grid-template-rows:1fr;visibility:visible}[hidden]{display:none!important}
+
+.tiles{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:20px;margin-bottom:50px}.tile{display:block;text-decoration:none;background:var(--panel);border:1px solid var(--line);border-radius:4px;padding:34px 26px;overflow-wrap:anywhere;transform:perspective(700px) rotateY(35deg);transform-style:preserve-3d}.tile h2{color:var(--acc);margin-bottom:12px}
+form{max-width:640px;margin:auto}form h2{font-size:34px;margin-bottom:20px}
+/* Store theme for FAQs and Support */
+@property --g{syntax:'<angle>';initial-value:0deg;inherits:false}
+:is([data-p=faq],[data-p=support]) .hero{min-height:56vh;display:flex;flex-direction:column;justify-content:center;align-items:center;text-align:center;background:radial-gradient(60% 80% at 20% 0,#1558d655,transparent),radial-gradient(50% 70% at 85% 10%,#8ab4ff26,transparent)}
+:is([data-p=faq],[data-p=support]) h1{max-width:none}
+:is([data-p=faq],[data-p=support]) .hero:before{content:'';position:absolute;inset:0;background:linear-gradient(var(--line) 1px,transparent 1px) 0 0/100% 46px,linear-gradient(90deg,var(--line) 1px,transparent 1px) 0 0/46px 100%;mask-image:radial-gradient(closest-side,#000,transparent);animation:grid 6s linear infinite}
+@keyframes grid{to{background-position:0 46px,46px 0}}
+.rings b{position:absolute;font:800 var(--s) Manrope,sans-serif;left:var(--l);top:var(--y);color:var(--acc);opacity:.18;animation:float var(--t) ease-in-out infinite}
+[data-p=support] .rings i{animation:wave 4s ease-out var(--d) infinite;border-color:var(--acc);opacity:0}
+@keyframes wave{from{transform:scale(.15);opacity:.8}to{transform:scale(1);opacity:0}}
+[data-p=faq] button[aria-pressed=true],.go{background:linear-gradient(100deg,#f3f6fd,#8ab4ff,#f3f6fd) 0 0/300%;color:#091225;border-color:transparent;animation:flow 6s linear infinite}@keyframes flow{to{background-position:300% 0}}
+.qa{border:1px solid var(--line);transform:perspective(900px) rotateX(-35deg) translateY(40px)}.qa:hover{translate:8px 0;border-color:var(--acc)}
+.qa.open,.tile:hover,.tile:focus-visible{border:2px solid transparent;background:linear-gradient(var(--panel),var(--panel)) padding-box,conic-gradient(from var(--g),#1558d6,#8ab4ff,#f3f6fd,#8ab4ff,#1558d6) border-box;animation:turn 4s linear infinite;box-shadow:0 20px 60px #1558d640}
+@keyframes turn{to{--g:360deg}}
+[data-p=support] .tile{border-radius:20px;text-align:center}.tile em{display:grid;place-items:center;width:62px;height:62px;margin:0 auto 16px;border-radius:50%;background:linear-gradient(135deg,#1558d6,#5b8ff0);font-size:28px;font-style:normal;animation:float 5s ease-in-out infinite}
+[data-p=support] form{background:var(--panel);border:1px solid var(--line);border-radius:24px;padding:38px 30px;box-shadow:0 30px 80px #0006}.go{padding:14px 30px;border-radius:12px}
+@media(max-width:760px){.doc,.split{grid-template-columns:1fr;gap:20px}.toc,.side{position:static}.layer{padding:28px}}
+@media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}.r{opacity:1;transform:none!important}}
+</style></head><body><div id="bar"></div>
+<div class="top">Shoes · sunglasses · frames · watches — HiFi Trend 17</div>
+<header><a class="logo" href="/storefront/">hifi<span>trend</span> <small>17</small></a><div class="menu" id="menu"><a href="/storefront/shop/">Shop</a><a href="/storefront/categories/">Categories</a><a href="/storefront/#reviews">Reviews</a><a href="/storefront/#offers">Offers</a></div><div class="act"><a href="/storefront/wishlist/">♡ Saved</a><a href="/storefront/profile/">○ Account</a><a href="/storefront/cart/">Bag ↗</a><button class="burger" aria-label="Toggle navigation" aria-expanded="false">☰</button></div></header>
+<nav class="tabs" aria-label="Help pages"></nav>
+<section class="hero"><div class="rings"></div><h1></h1><p></p></section><main></main>
+<footer><a href="/storefront/terms/">Terms &amp; Conditions</a><a href="/storefront/privacy/">Privacy Policy</a><a href="/storefront/faq/">FAQs</a><a href="/storefront/support/">Contact support</a><a href="/storefront/">Back to the store</a></footer>
+<script>
+const $=s=>document.querySelector(s);
+let S={support_phone:'8490919498',support_email:'eyezone1272@gmail.com',support_hours:'11:00 - 8:00, Monday - Saturday'};
+const esc=t=>String(t).replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
+const tile=(h,p,href,icon)=>`<${href?'a href="'+href+'"':'div'} class="tile r"><em aria-hidden="true">${icon}</em><h2>${h}</h2><p>${p}</p></${href?'a':'div'}>`;
+const pages={
+terms:['Terms & Conditions','Terms','The ground rules for shopping with us.',()=>[
+['Using the store','Give accurate details when you create an account or order, and keep your password private.'],
+['Products and prices','Prices are in Indian rupees. Photos and colours may differ slightly. Stock and prices can change before an order is placed.'],
+['Orders','An order depends on stock. We may contact you to confirm it, or cancel it if an item is unavailable or a price was shown in error.'],
+['Payment','Checkout shows the methods available, such as cash on delivery or an advance with the balance on delivery, before you order.'],
+['Delivery, returns and exchanges','Please confirm delivery time, return and exchange terms with us before you order.'],
+['Reviews','Be honest and respectful. Reviews appear after store approval.']].reduce((o,[h,p],i)=>[o[0]+`<a href="#c${i}">${h}</a>`,o[1]+`<article class="clause r" id="c${i}"><small>${i+1}</small><h2>${h}</h2><p>${p}</p></article>`],['','']).reduce((toc,body)=>`<div class="doc"><aside class="toc">${toc}</aside><div>${body}</div></div>`)],
+privacy:['Privacy Policy','Privacy','What we keep, why, and your choices.',()=>[
+['What we collect','Your name, email, phone, delivery addresses, orders, wishlist, reviews and newsletter sign-up.'],
+['Why','To run your account, deliver orders, answer you and send the codes you ask for.'],
+['Passwords and cookies','Passwords are stored as salted hashes. A sign-in cookie lasts up to 7 days. Your browser also remembers your bag and saved items.'],
+['Services we rely on','Email, SMS, Google sign-in and payment providers receive what they need when those features are used. Fonts load from Google.'],
+['Your choices',`Ask to see, correct or delete your data at ${esc(S.support_email)}.`]].map(([h,p],i)=>`<article class="layer r" style="--i:${i}"><h2>${h}</h2><p>${p}</p></article>`).join('')],
+faq:['Questions, answered','FAQs','Search or pick a topic.',()=>`<div class="split"><aside class="side"><input id="q" type="search" placeholder="Search questions" aria-label="Search questions"><div class="chips">${['All','Orders','Payment','Account'].map((c,i)=>`<button aria-pressed="${!i}">${c}</button>`).join('')}</div></aside><div>`+[
+['Orders','Where is my order?','Sign in and open Orders to see its status.'],
+['Orders','Can I cancel an order?','Contact us as soon as possible. Whether it can be cancelled depends on how far it has gone.'],
+['Orders','Can I return or exchange?','Contact us with your order number before sending anything back.'],
+['Payment','How can I pay?','Checkout lists the methods currently available.'],
+['Account','I forgot my password','Choose Forgot password on the sign-in box. We email you a 6-digit code.'],
+['Account','No code arrived?','Check spam, wait a minute, then ask for a new one.']].map(([c,q,a])=>`<div class="qa r" data-c="${c}"><button aria-expanded="false">${q}<span>+</span></button><div class="ans"><div><p>${a}</p></div></div></div>`).join('')+'<p id="none" hidden>No match. <a href="/storefront/support/">Ask us directly</a>.</p></div></div>'],
+support:['Talk to us','Support',"We're here to help.",()=>`<div class="tiles">${tile('Call',esc(S.support_phone),'tel:'+esc(S.support_phone),'✆')}${tile('Email',esc(S.support_email),'mailto:'+esc(S.support_email),'✉')}${tile('Hours',esc(S.support_hours),'','◷')}</div><form class="r"><h2>Write to us</h2><select name="t"><option>Order help</option><option>Return or exchange</option><option>Product question</option><option>Something else</option></select><input name="o" placeholder="Order number (optional)" aria-label="Order number"><textarea name="m" rows="5" required placeholder="How can we help?" aria-label="Message"></textarea><button class="go">Open in email app</button></form>`]};
+const key=location.pathname.split('/').filter(Boolean)[1]in pages?location.pathname.split('/').filter(Boolean)[1]:'faq';
+function draw(){const[title,,sub,body]=pages[key];document.title=title+' — HiFi Trend 17';
+$('.tabs').innerHTML=Object.entries(pages).map(([k,p])=>`<a href="/storefront/${k}/"${k===key?' aria-current="page"':''}>${p[1]}</a>`).join('');
+$('h1').innerHTML=title.split(' ').map((w,i)=>`<b style="animation-delay:${i*.12}s">${esc(w)}</b>`).join(' ');
+$('.hero p').textContent=sub;document.body.dataset.p=key;$('main').innerHTML=body();
+if(key==='privacy')$('.rings').innerHTML=[260,420,600,800].map((n,i)=>`<i style="--s:${n}px;--t:${12+i*8}s"></i>`).join('');
+if(key==='faq')$('.rings').innerHTML=[[8,18,90],[20,62,44],[78,14,60],[88,55,110],[68,70,40]].map(([l,y,n],i)=>`<b aria-hidden="true" style="--l:${l}%;--y:${y}%;--s:${n}px;--t:${5+i}s">?</b>`).join('');
+if(key==='support')$('.rings').innerHTML=[0,1,2,3].map(i=>`<i style="--s:720px;--d:${i}s"></i>`).join('');
+const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('in');document.querySelectorAll('.toc a').forEach(a=>{if(e.target.classList.contains('clause'))a.classList.toggle('on',a.hash==='#'+e.target.id)})}}),{rootMargin:'0px 0px -15% 0px',threshold:.1});
+document.querySelectorAll('.r').forEach(el=>io.observe(el));
+document.querySelectorAll('.qa button').forEach(b=>b.onclick=()=>b.setAttribute('aria-expanded',b.parentElement.classList.toggle('open')));
+document.querySelectorAll('.tile').forEach(t=>{t.onpointermove=e=>{const r=t.getBoundingClientRect();t.style.translate='0 -8px';t.style.rotate=`${(e.clientX-r.left)/r.width<.5?'y -':'y '}6deg`};t.onpointerleave=()=>{t.style.translate=t.style.rotate=''}});
+const q=$('#q');if(q){let cat='All';const run=()=>{let n=0;document.querySelectorAll('.qa').forEach(d=>{const ok=(cat==='All'||d.dataset.c===cat)&&d.textContent.toLowerCase().includes(q.value.toLowerCase());d.hidden=!ok;n+=ok});$('#none').hidden=!!n};q.oninput=run;document.querySelectorAll('.chips button').forEach(b=>b.onclick=()=>{cat=b.textContent;document.querySelectorAll('.chips button').forEach(x=>x.setAttribute('aria-pressed',x===b));run()})}
+const f=$('form');if(f)f.onsubmit=e=>{e.preventDefault();location.href=`mailto:${S.support_email}?subject=${encodeURIComponent(f.t.value+' '+f.o.value)}&body=${encodeURIComponent(f.m.value)}`}}
+$('.burger').onclick=e=>e.currentTarget.setAttribute('aria-expanded',$('#menu').classList.toggle('open'));
+addEventListener('scroll',()=>$('#bar').style.transform=`scaleX(${scrollY/(document.body.scrollHeight-innerHeight)||0})`);
+fetch('/api/store').then(r=>r.json()).then(d=>{for(const k in S)if(d.settings[k])S[k]=d.settings[k]}).catch(()=>{}).finally(draw);
+</script></body></html>
